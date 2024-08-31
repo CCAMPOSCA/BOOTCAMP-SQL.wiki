@@ -3,6 +3,7 @@
 Una empresa de distribución de productos electrónicos gestiona un almacén central desde donde se despachan productos a distintas tiendas minoristas. La empresa necesita un sistema para gestionar su inventario y los despachos de productos de manera eficiente, asegurando que los niveles de stock se mantengan dentro de los parámetros adecuados y que los despachos se realicen a tiempo.
 
 **Requerimientos del Sistema**
+
 **Productos y Proveedores**
 
 La empresa gestiona un catálogo de productos electrónicos que se almacenan en su almacén central.
@@ -20,7 +21,7 @@ Cuando una tienda minorista solicita productos, se genera una orden de despacho.
 La orden de despacho debe registrar la tienda solicitante, los productos solicitados, las cantidades, la fecha del pedido y la fecha de envío.
 Los productos despachados deben ser descontados del stock del almacén.
 
-**Tiendas y Clientes**
+**Tiendas**
 
 La empresa tiene varias tiendas minoristas que solicitan productos del almacén central.
 Es necesario llevar un registro de cada tienda con su ubicación y los productos que ha solicitado en el pasado.
