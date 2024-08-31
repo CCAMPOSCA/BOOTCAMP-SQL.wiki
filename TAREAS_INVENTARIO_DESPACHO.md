@@ -1,4 +1,5 @@
 **Tareas Prácticas**
+
 Creación de Tablas: Define las tablas en una base de datos relacional según el diagrama ER.
 
 Poblar la Base de Datos: Inserta datos ficticios para productos, proveedores, tiendas, órdenes de compra y despacho.
