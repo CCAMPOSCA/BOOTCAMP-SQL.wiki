@@ -1,0 +1,2 @@
+CREATE DATABASE dsrp_Gestion_Inventario_Despacho;
+go
